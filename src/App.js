@@ -20,7 +20,7 @@ function App() {
       <div className='mostrar'>
       
     <PgPrincipal nombre=" Reuht" pais="Escocia" cargo="Ingeniera" 
-    texto=" es una Ing de Economia " imagen="3"  ></PgPrincipal>
+    texto=" es una Ing de Economia a " imagen="3"  ></PgPrincipal>
       </div>
 
       
